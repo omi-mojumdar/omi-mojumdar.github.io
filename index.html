@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Omi Mojumdar — AI Automation for Businesses</title>
-  <meta name="description" content="AI Automation & workflow solutions for businesses. Lead capture, estimate follow-up, and customer support automation built with n8n." />
+
+  <title>Real Estate Lead Management &amp; AI Automation | Omi Mojumdar</title>
+  <meta name="description" content="Real Estate lead management and AI automation for US residential teams. Automate lead capture, buyer/seller/renter qualification, CRM updates, follow-ups, appointments, and meeting outcomes." />
+  <meta name="theme-color" content="#ffffff" />
+  <meta property="og:title" content="Real Estate Lead Management &amp; AI Automation | Omi Mojumdar" />
+  <meta property="og:description" content="AI-powered lead management and workflow automation for US residential real estate teams." />
+  <meta property="og:type" content="website" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <!-- Portfolio section styles (user will provide) -->
+
   <link rel="stylesheet" href="style.css" />
-  <!-- Pricing section inline styles -->
+
   <style>
     :root {
       --purple: #5146E5;
@@ -25,178 +31,922 @@
       --green-soft: #EAF8F1;
       --shadow: 0 12px 35px rgba(25, 30, 60, .06);
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      margin: 0; background: #fff; color: var(--ink);
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
       font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: inherit; }
-    .container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
 
-    /* ── Navigation ── */
-    .site-header { height: 68px; border-bottom: 1px solid #F0F0F3; background: rgba(255,255,255,.96); position: sticky; top: 0; z-index: 100; }
-    .nav { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .nav__logo { text-decoration: none; font-weight: 800; letter-spacing: -.04em; font-size: 17px; white-space: nowrap; color: var(--ink); }
-    .nav-links { display: flex; align-items: center; gap: 28px; margin-left: auto; }
-    .nav-links a { text-decoration: none; font-size: 12px; font-weight: 500; color: #626777; transition: color .2s; }
-    .nav-links a:hover { color: var(--purple); }
-    .nav-actions { display: flex; align-items: center; gap: 10px; }
-    .nav-link { font-size: 12px; text-decoration: none; color: #626777; padding: 9px 12px; }
-    .nav-cta { background: var(--purple); color: #fff; text-decoration: none; font-size: 12px; font-weight: 700; padding: 10px 17px; border-radius: 999px; transition: background .2s, transform .2s; }
-    .nav-cta:hover { background: var(--purple-dark); transform: translateY(-1px); }
-    .menu-toggle { display: none; border: 0; background: none; color: var(--ink); font-size: 22px; cursor: pointer; }
+    a {
+      color: inherit;
+    }
 
-    /* ── Pricing intro ── */
-    .pricing-intro { text-align: center; padding: 65px 20px 42px; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 7px; background: var(--purple-soft); color: var(--purple-dark); border-radius: 999px; padding: 7px 12px; font-size: 11px; font-weight: 700; letter-spacing: .035em; text-transform: uppercase; margin-bottom: 18px; }
-    .eyebrow-dot { width: 6px; height: 6px; border-radius: 100%; background: var(--purple); }
-    .pricing-intro h2 { margin: 0; font-size: clamp(28px, 4vw, 42px); line-height: 1.12; letter-spacing: -.05em; font-weight: 800; }
-    .pricing-intro p { margin: 13px auto 0; max-width: 650px; color: var(--muted); font-size: 14px; line-height: 1.7; }
-    .delivery-line { margin-top: 15px !important; font-size: 12px !important; color: #53596B !important; }
-    .delivery-line strong { color: var(--purple-dark); font-weight: 700; }
+    .container {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+    }
 
-    /* ── Pricing cards ── */
-    .plans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding-bottom: 34px; }
-    .plan { border: 1px solid var(--line); border-radius: 13px; padding: 22px 19px 20px; min-height: 330px; display: flex; flex-direction: column; background: var(--surface); position: relative; }
-    .plan.featured { background: var(--purple); border-color: var(--purple); color: #fff; box-shadow: 0 15px 32px rgba(81,70,229,.17); }
-    .plan-badge { position: absolute; top: -11px; left: 50%; transform: translateX(-50%); border-radius: 999px; padding: 5px 12px; color: #fff; background: #15162B; white-space: nowrap; font-size: 10px; font-weight: 700; letter-spacing: .02em; }
-    .plan-name { color: var(--purple-dark); font-size: 12px; font-weight: 600; margin-bottom: 11px; }
-    .featured .plan-name { color: #E7E5FF; }
-    .plan-price { font-size: 32px; line-height: 1; font-weight: 800; letter-spacing: -.055em; }
-    .plan-price small { font-size: 12px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
-    .featured .plan-price small { color: #E4E2FF; }
-    .plan-period { color: var(--muted); font-size: 10px; margin-top: 7px; min-height: 14px; }
-    .featured .plan-period { color: #E1DFFF; }
-    .plan-desc { color: #646A79; font-size: 11px; line-height: 1.55; margin: 15px 0; min-height: 50px; }
-    .featured .plan-desc { color: #F1F0FF; }
-    .plan-button { display: block; text-align: center; text-decoration: none; border-radius: 999px; padding: 10px 12px; font-size: 11px; font-weight: 700; background: var(--purple); color: #fff; transition: transform .2s, background .2s; }
-    .plan-button:hover { transform: translateY(-1px); background: var(--purple-dark); }
-    .featured .plan-button { background: #fff; color: var(--purple-dark); }
-    .featured .plan-button:hover { background: #F4F3FF; }
-    .plan-features { list-style: none; padding: 15px 0 0; margin: 17px 0 0; border-top: 1px solid var(--line); display: grid; gap: 10px; }
-    .featured .plan-features { border-color: rgba(255,255,255,.22); }
-    .plan-features li { display: flex; align-items: flex-start; gap: 8px; font-size: 10.5px; line-height: 1.45; color: #555B6C; }
-    .featured .plan-features li { color: #fff; }
-    .tick { width: 14px; height: 14px; flex: 0 0 14px; display: inline-grid; place-items: center; border: 1px solid #B8B9C5; border-radius: 50%; color: var(--purple); font-size: 9px; font-weight: 800; margin-top: 0; }
-    .featured .tick { border-color: rgba(255,255,255,.7); color: #fff; }
-    .scope-note { text-align: center; color: #7A7F8D; font-size: 11px; line-height: 1.6; margin: -16px auto 38px; max-width: 850px; }
+    /* Navigation */
+    .site-header {
+      height: 68px;
+      border-bottom: 1px solid #F0F0F3;
+      background: rgba(255,255,255,.96);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
 
-    /* ── Trust strip ── */
-    .trust { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 27px; padding: 19px 8px; margin-bottom: 43px; border-top: 1px solid #F0F0F3; border-bottom: 1px solid #F0F0F3; }
-    .trust-item { display: flex; align-items: center; gap: 8px; color: #697080; font-size: 10.5px; }
-    .trust-dot { width: 6px; height: 6px; background: var(--green); border-radius: 50%; }
+    .nav {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
 
-    /* ── Sections (pricing) ── */
-    .pricing-section { padding: 0 0 55px; }
-    .section-heading { text-align: center; margin-bottom: 23px; }
-    .section-kicker { color: var(--purple); text-transform: uppercase; letter-spacing: .1em; font-size: 9px; font-weight: 750; margin-bottom: 8px; }
-    .section-heading h2 { font-size: 22px; line-height: 1.2; letter-spacing: -.04em; margin: 0; font-weight: 800; }
-    .section-heading p { margin: 8px auto 0; color: var(--muted); font-size: 12px; line-height: 1.6; max-width: 650px; }
+    .nav__logo {
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      font-size: 17px;
+      white-space: nowrap;
+      color: var(--ink);
+    }
 
-    /* ── Compare table ── */
-    .table-wrap { overflow-x: auto; border: 1px solid #ECECF1; border-radius: 12px; }
-    table { border-collapse: collapse; width: 100%; min-width: 760px; background: #fff; }
-    thead th { padding: 13px 14px; font-size: 10px; font-weight: 700; color: #656B79; text-align: center; background: #F8F9FC; border-bottom: 1px solid #ECECF1; white-space: nowrap; }
-    thead th:first-child { text-align: left; width: 36%; }
-    thead th.core-col { background: var(--purple); color: #fff; }
-    tbody td { padding: 10px 14px; border-bottom: 1px solid #F0F0F3; font-size: 10.5px; color: #555C6B; text-align: center; }
-    tbody td:first-child { text-align: left; color: #343949; font-weight: 550; }
-    tbody td.core-col { background: #F7F6FF; }
-    tbody tr:last-child td { border-bottom: 0; }
-    .group-row td { padding: 9px 14px; text-align: left !important; color: #707687; font-size: 9px; text-transform: uppercase; letter-spacing: .09em; font-weight: 750; background: #F7F8FB; }
-    .yes { color: var(--green); font-size: 14px; font-weight: 800; }
-    .no { color: #B8BDC8; }
-    .custom { color: var(--purple-dark); font-size: 9px; font-weight: 700; background: var(--purple-soft); padding: 4px 7px; border-radius: 999px; white-space: nowrap; }
-    .table-note { color: #858A97; font-size: 10px; line-height: 1.6; margin: 12px 2px 0; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-left: auto;
+    }
 
-    /* ── Maintenance ── */
-    .maintenance-section { background: #FAFAFD; border-top: 1px solid #F0F0F4; border-bottom: 1px solid #F0F0F4; padding: 48px 0 52px; margin-bottom: 54px; }
-    .maint-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 15px; }
-    .maint-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 21px; }
-    .maint-card.recommended { border: 1.5px solid var(--purple); box-shadow: 0 10px 25px rgba(81,70,229,.07); }
-    .maint-name { color: #6C7281; font-size: 11px; font-weight: 700; margin-bottom: 8px; }
-    .maint-price { font-size: 27px; font-weight: 800; letter-spacing: -.05em; }
-    .maint-price span { color: var(--muted); font-size: 10px; font-weight: 500; letter-spacing: 0; }
-    .maint-desc { margin-top: 8px; color: #777D8B; font-size: 10.5px; line-height: 1.6; min-height: 36px; }
-    .maint-list { list-style: none; margin: 15px 0 0; padding: 14px 0 0; border-top: 1px solid #F0F0F3; display: grid; gap: 9px; }
-    .maint-list li { display: flex; gap: 8px; font-size: 10.5px; line-height: 1.45; color: #555C6B; }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 500;
+      color: #626777;
+      transition: color .2s;
+    }
 
-    /* ── FAQ ── */
-    .faq-layout { display: grid; grid-template-columns: 185px minmax(0,1fr); gap: 32px; align-items: start; }
-    .faq-tabs { border-right: 1px solid #ECECF1; padding: 0 18px 6px 0; display: grid; gap: 7px; }
-    .faq-tab { width: 100%; text-align: left; border: 0; background: transparent; padding: 11px 10px; display: flex; align-items: center; gap: 9px; border-radius: 8px; color: #747A89; font: 600 10.5px Inter, sans-serif; cursor: pointer; }
-    .faq-tab:hover { background: #F7F7FC; color: var(--purple); }
-    .faq-tab.active { background: var(--purple-soft); color: var(--purple-dark); }
-    .faq-tab svg { width: 14px; height: 14px; }
-    .faq-panel { display: none; }
-    .faq-panel.active { display: block; }
-    .faq-list { border-top: 1px solid #ECECF1; }
-    .faq-item { border-bottom: 1px solid #ECECF1; }
-    .faq-question { width: 100%; padding: 17px 2px; border: 0; background: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; cursor: pointer; font: 600 11.5px Inter, sans-serif; color: #313646; }
-    .faq-question:hover { color: var(--purple-dark); }
-    .faq-chevron { color: #8D92A0; font-size: 17px; transition: transform .2s; }
-    .faq-item.open .faq-chevron { transform: rotate(180deg); }
-    .faq-answer { display: none; color: #777D8B; font-size: 11px; line-height: 1.75; padding: 0 28px 16px 2px; }
-    .faq-item.open .faq-answer { display: block; }
+    .nav-links a:hover {
+      color: var(--purple);
+    }
 
-    /* ── Bottom CTA ── */
-    .pricing-cta { margin-top: 48px; background: #F7F7FC; border: 1px solid #ECECF5; border-radius: 14px; padding: 32px 24px; text-align: center; }
-    .pricing-cta h2 { margin: 0; font-size: 22px; letter-spacing: -.04em; }
-    .pricing-cta p { color: var(--muted); font-size: 12px; margin: 9px 0 19px; }
-    .pricing-cta-btn { display: inline-block; border-radius: 999px; padding: 11px 21px; background: var(--purple); color: #fff; font-size: 11px; font-weight: 700; text-decoration: none; }
-    .pricing-cta-btn:hover { background: var(--purple-dark); }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
 
-    /* ── Footer ── */
-    .site-footer { border-top: 1px solid #ECECF1; padding: 35px 0 18px; }
-    .footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3,1fr); gap: 35px; }
-    .footer-brand p { max-width: 260px; margin: 13px 0 14px; color: #858A97; font-size: 10px; line-height: 1.7; }
-    .footer-contact-btn { display: inline-block; border-radius: 999px; padding: 7px 12px; background: var(--purple); color: #fff; font-size: 10px; font-weight: 700; text-decoration: none; }
-    .footer-col h3 { margin: 3px 0 14px; font-size: 10px; font-weight: 750; }
-    .footer-col a { display: block; margin: 0 0 10px; color: #858A97; font-size: 10px; text-decoration: none; }
-    .footer-col a:hover { color: var(--purple); }
-    .footer-bottom { display: flex; justify-content: space-between; gap: 18px; align-items: center; border-top: 1px solid #F0F0F3; margin-top: 28px; padding-top: 15px; color: #969AA5; font-size: 9px; }
-    .socials { display: flex; gap: 7px; }
-    .socials a { width: 24px; height: 24px; border-radius: 50%; background: #F1F1F6; display: grid; place-items: center; text-decoration: none; color: #777D8B; font-size: 10px; font-weight: 800; }
+    .nav-link {
+      font-size: 12px;
+      text-decoration: none;
+      color: #626777;
+      padding: 9px 12px;
+    }
 
-    /* ── Responsive ── */
+    .nav-cta {
+      background: var(--purple);
+      color: #fff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 10px 17px;
+      border-radius: 999px;
+      transition: background .2s, transform .2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--purple-dark);
+      transform: translateY(-1px);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: none;
+      color: var(--ink);
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* Pricing intro */
+    .pricing-intro {
+      text-align: center;
+      padding: 65px 20px 42px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--purple-soft);
+      color: var(--purple-dark);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .035em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 100%;
+      background: var(--purple);
+    }
+
+    .pricing-intro h2 {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.12;
+      letter-spacing: -.05em;
+      font-weight: 800;
+    }
+
+    .pricing-intro p {
+      margin: 13px auto 0;
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .delivery-line {
+      margin-top: 15px !important;
+      font-size: 12px !important;
+      color: #53596B !important;
+    }
+
+    .delivery-line strong {
+      color: var(--purple-dark);
+      font-weight: 700;
+    }
+
+    /* Pricing cards */
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      padding-bottom: 34px;
+    }
+
+    .plan {
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 22px 19px 20px;
+      min-height: 330px;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      position: relative;
+    }
+
+    .plan.featured {
+      background: var(--purple);
+      border-color: var(--purple);
+      color: #fff;
+      box-shadow: 0 15px 32px rgba(81,70,229,.17);
+    }
+
+    .plan-badge {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 999px;
+      padding: 5px 12px;
+      color: #fff;
+      background: #15162B;
+      white-space: nowrap;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+
+    .plan-name {
+      color: var(--purple-dark);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 11px;
+    }
+
+    .featured .plan-name {
+      color: #E7E5FF;
+    }
+
+    .plan-price {
+      font-size: 32px;
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: -.055em;
+    }
+
+    .plan-price small {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0;
+    }
+
+    .featured .plan-price small {
+      color: #E4E2FF;
+    }
+
+    .plan-period {
+      color: var(--muted);
+      font-size: 10px;
+      margin-top: 7px;
+      min-height: 14px;
+    }
+
+    .featured .plan-period {
+      color: #E1DFFF;
+    }
+
+    .plan-desc {
+      color: #646A79;
+      font-size: 11px;
+      line-height: 1.55;
+      margin: 15px 0;
+      min-height: 50px;
+    }
+
+    .featured .plan-desc {
+      color: #F1F0FF;
+    }
+
+    .plan-button {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 10px 12px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--purple);
+      color: #fff;
+      transition: transform .2s, background .2s;
+    }
+
+    .plan-button:hover {
+      transform: translateY(-1px);
+      background: var(--purple-dark);
+    }
+
+    .featured .plan-button {
+      background: #fff;
+      color: var(--purple-dark);
+    }
+
+    .featured .plan-button:hover {
+      background: #F4F3FF;
+    }
+
+    .plan-features {
+      list-style: none;
+      padding: 15px 0 0;
+      margin: 17px 0 0;
+      border-top: 1px solid var(--line);
+      display: grid;
+      gap: 10px;
+    }
+
+    .featured .plan-features {
+      border-color: rgba(255,255,255,.22);
+    }
+
+    .plan-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 10.5px;
+      line-height: 1.45;
+      color: #555B6C;
+    }
+
+    .featured .plan-features li {
+      color: #fff;
+    }
+
+    .tick {
+      width: 14px;
+      height: 14px;
+      flex: 0 0 14px;
+      display: inline-grid;
+      place-items: center;
+      border: 1px solid #B8B9C5;
+      border-radius: 50%;
+      color: var(--purple);
+      font-size: 9px;
+      font-weight: 800;
+      margin-top: 0;
+    }
+
+    .featured .tick {
+      border-color: rgba(255,255,255,.7);
+      color: #fff;
+    }
+
+    .scope-note {
+      text-align: center;
+      color: #7A7F8D;
+      font-size: 11px;
+      line-height: 1.6;
+      margin: -16px auto 38px;
+      max-width: 850px;
+    }
+
+    /* Trust strip */
+    .trust {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 27px;
+      padding: 19px 8px;
+      margin-bottom: 43px;
+      border-top: 1px solid #F0F0F3;
+      border-bottom: 1px solid #F0F0F3;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #697080;
+      font-size: 10.5px;
+    }
+
+    .trust-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+    }
+
+    /* Pricing sections */
+    .pricing-section {
+      padding: 0 0 55px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 23px;
+    }
+
+    .section-kicker {
+      color: var(--purple);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      font-size: 9px;
+      font-weight: 750;
+      margin-bottom: 8px;
+    }
+
+    .section-heading h2 {
+      font-size: 22px;
+      line-height: 1.2;
+      letter-spacing: -.04em;
+      margin: 0;
+      font-weight: 800;
+    }
+
+    .section-heading p {
+      margin: 8px auto 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+      max-width: 650px;
+    }
+
+    /* Compare table */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid #ECECF1;
+      border-radius: 12px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      min-width: 760px;
+      background: #fff;
+    }
+
+    thead th {
+      padding: 13px 14px;
+      font-size: 10px;
+      font-weight: 700;
+      color: #656B79;
+      text-align: center;
+      background: #F8F9FC;
+      border-bottom: 1px solid #ECECF1;
+      white-space: nowrap;
+    }
+
+    thead th:first-child {
+      text-align: left;
+      width: 36%;
+    }
+
+    thead th.core-col {
+      background: var(--purple);
+      color: #fff;
+    }
+
+    tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #F0F0F3;
+      font-size: 10.5px;
+      color: #555C6B;
+      text-align: center;
+    }
+
+    tbody td:first-child {
+      text-align: left;
+      color: #343949;
+      font-weight: 550;
+    }
+
+    tbody td.core-col {
+      background: #F7F6FF;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .group-row td {
+      padding: 9px 14px;
+      text-align: left !important;
+      color: #707687;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .09em;
+      font-weight: 750;
+      background: #F7F8FB;
+    }
+
+    .yes {
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .no {
+      color: #B8BDC8;
+    }
+
+    .custom {
+      color: var(--purple-dark);
+      font-size: 9px;
+      font-weight: 700;
+      background: var(--purple-soft);
+      padding: 4px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .table-note {
+      color: #858A97;
+      font-size: 10px;
+      line-height: 1.6;
+      margin: 12px 2px 0;
+    }
+
+    /* Maintenance */
+    .maintenance-section {
+      background: #FAFAFD;
+      border-top: 1px solid #F0F0F4;
+      border-bottom: 1px solid #F0F0F4;
+      padding: 48px 0 52px;
+      margin-bottom: 54px;
+    }
+
+    .maint-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 15px;
+    }
+
+    .maint-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 21px;
+    }
+
+    .maint-card.recommended {
+      border: 1.5px solid var(--purple);
+      box-shadow: 0 10px 25px rgba(81,70,229,.07);
+    }
+
+    .maint-name {
+      color: #6C7281;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .maint-price {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -.05em;
+    }
+
+    .maint-price span {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    .maint-desc {
+      margin-top: 8px;
+      color: #777D8B;
+      font-size: 10.5px;
+      line-height: 1.6;
+      min-height: 36px;
+    }
+
+    .maint-list {
+      list-style: none;
+      margin: 15px 0 0;
+      padding: 14px 0 0;
+      border-top: 1px solid #F0F0F3;
+      display: grid;
+      gap: 9px;
+    }
+
+    .maint-list li {
+      display: flex;
+      gap: 8px;
+      font-size: 10.5px;
+      line-height: 1.45;
+      color: #555C6B;
+    }
+
+    /* FAQ */
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 185px minmax(0,1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .faq-tabs {
+      border-right: 1px solid #ECECF1;
+      padding: 0 18px 6px 0;
+      display: grid;
+      gap: 7px;
+    }
+
+    .faq-tab {
+      width: 100%;
+      text-align: left;
+      border: 0;
+      background: transparent;
+      padding: 11px 10px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border-radius: 8px;
+      color: #747A89;
+      font: 600 10.5px Inter, sans-serif;
+      cursor: pointer;
+    }
+
+    .faq-tab:hover {
+      background: #F7F7FC;
+      color: var(--purple);
+    }
+
+    .faq-tab.active {
+      background: var(--purple-soft);
+      color: var(--purple-dark);
+    }
+
+    .faq-tab svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .faq-panel {
+      display: none;
+    }
+
+    .faq-panel.active {
+      display: block;
+    }
+
+    .faq-list {
+      border-top: 1px solid #ECECF1;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #ECECF1;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 17px 2px;
+      border: 0;
+      background: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
+      font: 600 11.5px Inter, sans-serif;
+      color: #313646;
+    }
+
+    .faq-question:hover {
+      color: var(--purple-dark);
+    }
+
+    .faq-chevron {
+      color: #8D92A0;
+      font-size: 17px;
+      transition: transform .2s;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      display: none;
+      color: #777D8B;
+      font-size: 11px;
+      line-height: 1.75;
+      padding: 0 28px 16px 2px;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    /* Bottom CTA */
+    .pricing-cta {
+      margin-top: 48px;
+      background: #F7F7FC;
+      border: 1px solid #ECECF5;
+      border-radius: 14px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .pricing-cta h2 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -.04em;
+    }
+
+    .pricing-cta p {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 9px 0 19px;
+    }
+
+    .pricing-cta-btn {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 11px 21px;
+      background: var(--purple);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .pricing-cta-btn:hover {
+      background: var(--purple-dark);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid #ECECF1;
+      padding: 35px 0 18px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr repeat(3,1fr);
+      gap: 35px;
+    }
+
+    .footer-brand p {
+      max-width: 260px;
+      margin: 13px 0 14px;
+      color: #858A97;
+      font-size: 10px;
+      line-height: 1.7;
+    }
+
+    .footer-contact-btn {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 7px 12px;
+      background: var(--purple);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .footer-col h3 {
+      margin: 3px 0 14px;
+      font-size: 10px;
+      font-weight: 750;
+    }
+
+    .footer-col a {
+      display: block;
+      margin: 0 0 10px;
+      color: #858A97;
+      font-size: 10px;
+      text-decoration: none;
+    }
+
+    .footer-col a:hover {
+      color: var(--purple);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: center;
+      border-top: 1px solid #F0F0F3;
+      margin-top: 28px;
+      padding-top: 15px;
+      color: #969AA5;
+      font-size: 9px;
+    }
+
+    .socials {
+      display: flex;
+      gap: 7px;
+    }
+
+    .socials a {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #F1F1F6;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      color: #777D8B;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    /* Responsive */
     @media (max-width: 920px) {
-      .plans { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 22px; }
-      .plan { min-height: 310px; }
-      .nav-links { gap: 17px; }
+      .plans {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+        row-gap: 22px;
+      }
+
+      .plan {
+        min-height: 310px;
+      }
+
+      .nav-links {
+        gap: 17px;
+      }
     }
+
     @media (max-width: 650px) {
-      .container { width: min(100% - 32px, 540px); }
-      .site-header { height: 62px; }
-      .nav-links, .nav-actions { display: none; }
-      .menu-toggle { display: block; }
-      .nav.mobile-open .nav-links { display: flex; position: absolute; z-index: 10; top: 62px; left: 0; right: 0; padding: 16px 24px; flex-direction: column; align-items: flex-start; background: #fff; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
-      .pricing-intro { padding: 48px 16px 31px; }
-      .plans { grid-template-columns: 1fr; gap: 17px; }
-      .plan { min-height: 0; padding: 21px; }
-      .plan-desc { min-height: 0; }
-      .trust { justify-content: flex-start; gap: 12px 17px; margin-bottom: 35px; }
-      .maint-grid { grid-template-columns: 1fr; }
-      .faq-layout { grid-template-columns: 1fr; gap: 17px; }
-      .faq-tabs { border-right: 0; border-bottom: 1px solid #ECECF1; padding: 0 0 10px; display: flex; flex-wrap: wrap; }
-      .faq-tab { width: auto; }
-      .footer-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 25px 20px; }
-      .footer-brand { grid-column: 1 / -1; }
-      .footer-bottom { align-items: flex-start; flex-direction: column; }
+      .container {
+        width: min(100% - 32px, 540px);
+      }
+
+      .site-header {
+        height: 62px;
+      }
+
+      .nav-links,
+      .nav-actions {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav.mobile-open .nav-links {
+        display: flex;
+        position: absolute;
+        z-index: 10;
+        top: 62px;
+        left: 0;
+        right: 0;
+        padding: 16px 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+        box-shadow: var(--shadow);
+      }
+
+      .pricing-intro {
+        padding: 48px 16px 31px;
+      }
+
+      .plans {
+        grid-template-columns: 1fr;
+        gap: 17px;
+      }
+
+      .plan {
+        min-height: 0;
+        padding: 21px;
+      }
+
+      .plan-desc {
+        min-height: 0;
+      }
+
+      .trust {
+        justify-content: flex-start;
+        gap: 12px 17px;
+        margin-bottom: 35px;
+      }
+
+      .maint-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .faq-layout {
+        grid-template-columns: 1fr;
+        gap: 17px;
+      }
+
+      .faq-tabs {
+        border-right: 0;
+        border-bottom: 1px solid #ECECF1;
+        padding: 0 0 10px;
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .faq-tab {
+        width: auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+        gap: 25px 20px;
+      }
+
+      .footer-brand {
+        grid-column: 1 / -1;
+      }
+
+      .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+      }
     }
+
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <!-- NAVIGATION -->
   <header class="site-header">
     <div class="container nav" id="topNav">
-      <a href="#" class="nav__logo">Omi Mojumdar</a>
+
+      <a href="#hero" class="nav__logo">
+        Real Estate <span aria-hidden="true">·</span> Omi Mojumdar
+      </a>
+
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#projects">Projects</a>
@@ -204,87 +954,108 @@
         <a href="#how-it-works">How It Works</a>
         <a href="#faq">FAQ</a>
       </nav>
+
       <div class="nav-actions">
         <a class="nav-link" href="https://www.linkedin.com/in/omi-mojumdar-900923388/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="nav-cta" href="https://calendly.com/omimojumdar88/15min" target="_blank" rel="noopener">Book a call</a>
+        <a class="nav-cta" href="https://calendly.com/omimojumdar88/new-meeting" target="_blank" rel="noopener">Book a call</a>
       </div>
+
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
+
     </div>
   </header>
 
   <main>
 
-    <!-- ═══════════════════ HERO ═══════════════════ -->
+    <!-- HERO -->
     <section class="hero" id="hero">
       <div class="hero__inner">
-        <p class="hero__eyebrow">AI Automation &amp; Agent Developer · Bangladesh</p>
-        <h1 class="hero__headline">
-          Capture more enquiries.<br />
-          Follow up consistently.<br />
-          Spend less time on admin.
-        </h1>
-        <p class="hero__sub">
-          Practical AI and workflow automation for service, professional, and
-          e-commerce businesses — designed around the way your team handles
-          enquiries, follow-ups, appointments, and customer questions.
+
+        <p class="hero__eyebrow">
+          REAL ESTATE AI AUTOMATION · US RESIDENTIAL TEAMS
         </p>
+
+        <h1 class="hero__headline">
+          Real Estate Lead Management.<br />
+          From First Enquiry to Appointment.
+        </h1>
+
+        <p class="hero__sub">
+          I build AI-powered automation systems for US residential real estate
+          business capturing buyer, seller, and renter enquiries, qualifying leads,
+          keeping CRM records updated, managing follow-ups, coordinating
+          appointments, and tracking meeting outcomes.
+        </p>
+
         <div class="hero__actions">
-          <a href="https://calendly.com/omimojumdar88/15min" class="btn btn--primary" target="_blank" rel="noopener">
-            Book a Free Discovery Call
+          <a href="https://calendly.com/omimojumdar88/new-meeting" class="btn btn--primary" target="_blank" rel="noopener">
+            Book a Free 15-Minute Discovery Call
           </a>
-          <a href="#services" class="btn btn--secondary">See My Services</a>
+
+          <a href="#projects" class="btn btn--secondary">
+            Explore Real Estate Projects
+          </a>
         </div>
+
       </div>
     </section>
 
-    <!-- ═══════════════════ ABOUT ═══════════════════ -->
+    <!-- ABOUT -->
     <section class="about" id="about">
       <div class="container">
         <div class="about__layout">
 
-          <!-- Left: text + tools -->
           <div class="about__content">
             <div class="about__text">
+
               <h2 class="section-title">About Me</h2>
+
               <p>
-                I'm Omi Mojumdar, an AI Automation &amp; Agent Developer based in
-                Bangladesh. I work remotely with businesses and build workflow
-                systems using n8n, APIs, webhooks, JavaScript, Google Sheets,
-                email integrations, and AI tools.
+                I'm Omi Mojumdar, an AI Automation &amp; Business Systems Specialist
+                based in Bangladesh. I focus on building practical lead-management
+                and workflow automation systems for US residential real estate teams.
               </p>
+
               <p>
-                My focus is on practical business workflows: capturing and
-                organizing leads, managing estimate follow-ups, and handling
-                repeat customer questions.
+                My work covers the lead-management process: capturing buyer, seller,
+                and renter enquiries, assisting with lead qualification, organizing
+                CRM records, managing follow-ups, connecting appointment workflows,
+                and recording meeting outcomes.
               </p>
+
               <p>
-                You don't need to understand n8n or the technical setup. I take
-                care of workflow design, integrations, testing, and handover —
-                while we agree on the business rules and access needed before
-                development begins.
+                I work with tools such as n8n, HubSpot, Google Sheets, Gmail, Slack,
+                Tally, Calendly, Cal.com, Lovable, APIs, webhooks, and AI integrations.
+                I handle workflow design, integrations, testing, documentation, and
+                handover based on the business rules agreed with each client.
               </p>
+
             </div>
+
             <div class="about__stack">
               <h3 class="about__stack-label">Tools I Work With</h3>
+
               <ul class="tag-list">
                 <li class="tag">n8n</li>
-                <li class="tag">APIs &amp; Webhooks</li>
-                <li class="tag">JavaScript</li>
+                <li class="tag">HubSpot</li>
                 <li class="tag">Google Sheets</li>
-                <li class="tag">Email Integrations</li>
-                <li class="tag">Groq AI</li>
-                <li class="tag">Pinecone</li>
+                <li class="tag">Gmail</li>
+                <li class="tag">Slack</li>
+                <li class="tag">Tally</li>
+                <li class="tag">Calendly</li>
+                <li class="tag">Cal.com</li>
                 <li class="tag">Lovable</li>
+                <li class="tag">Gemini AI</li>
+                <li class="tag">APIs &amp; Webhooks</li>
               </ul>
             </div>
+
           </div>
 
-          <!-- Right: profile photo -->
-          <!-- Place your photo at: images/profile.jpg -->
           <div class="about__image">
             <img
               src="images/profile.png"
-              alt="Omi Mojumdar — AI Automation & Agent Developer"
+              alt="Omi Mojumdar — Real Estate AI Automation Specialist"
               class="about__photo"
             />
           </div>
@@ -293,44 +1064,53 @@
       </div>
     </section>
 
-    <!-- ═══════════════════ SERVICES ═══════════════════ -->
+    <!-- SERVICES -->
     <section class="services" id="services">
       <div class="container">
+
         <div class="section-header">
-          <h2 class="section-title">What I Do</h2>
+          <h2 class="section-title">Real Estate Automation Services</h2>
+
           <p class="section-desc">
-            End-to-end AI automation services for businesses — from the first
-            website enquiry all the way through to booked meetings and pipeline updates.
+            Connected lead-management services for US residential real estate teams —
+            from the first property enquiry through qualification, follow-up,
+            appointment booking, and pipeline tracking.
           </p>
         </div>
 
         <div class="services__grid">
 
-          <!-- ── 01 ── -->
           <article class="service-card">
             <span class="service-card__number">01</span>
-            <h3 class="service-card__title">Lead Capture &amp; CRM Setup &amp; Integration</h3>
+
+            <h3 class="service-card__title">
+              Lead Capture &amp; CRM Setup &amp; Integration
+            </h3>
+
             <p class="service-card__desc">
-              Connects your website forms or webhook sources directly to HubSpot
-              or Google Sheets. Every new enquiry is captured, cleaned, and
-              saved automatically — no manual data entry required.
+              Connect website forms and enquiry sources to HubSpot or Google Sheets.
+              New property enquiries are validated, organized, and saved automatically
+              so agents have a consistent record to work from.
             </p>
+
             <ul class="service-card__points">
-              <li>Up to 2 form or webhook intake sources</li>
+              <li>Website form and webhook intake</li>
               <li>Field validation &amp; duplicate detection</li>
-              <li>Instant Gmail &amp; Slack owner alerts</li>
+              <li>Gmail &amp; Slack agent notifications</li>
             </ul>
           </article>
 
-          <!-- ── 02 ── -->
           <article class="service-card">
             <span class="service-card__number">02</span>
+
             <h3 class="service-card__title">AI Lead Qualification</h3>
+
             <p class="service-card__desc">
-              Uses AI to classify each incoming lead as Buyer, Seller, or Renter
-              and score them Hot, Warm, or Cold based on your business rules.
-              Low-confidence leads are flagged for manual review.
+              Use AI-assisted classification to identify buyer, seller, or renter
+              intent and organize the enquiry using agreed lead-priority rules.
+              Low-confidence cases can be flagged for agent review.
             </p>
+
             <ul class="service-card__points">
               <li>Buyer / Seller / Renter classification</li>
               <li>Hot / Warm / Cold priority scoring</li>
@@ -338,96 +1118,117 @@
             </ul>
           </article>
 
-          <!-- ── 03 ── -->
           <article class="service-card">
             <span class="service-card__number">03</span>
+
             <h3 class="service-card__title">Automated Follow-Up Sequence</h3>
+
             <p class="service-card__desc">
-              Sends a capped sequence of follow-up emails to leads that haven't
-              responded. CRM status is checked before every send, and the
-              sequence stops the moment a reply is detected.
+              Send a controlled sequence of follow-up emails to eligible leads.
+              CRM status is checked before scheduled messages, and configured
+              reply-handling rules help prevent unnecessary follow-ups.
             </p>
+
             <ul class="service-card__points">
-              <li>Up to 3 scheduled follow-up emails</li>
+              <li>Scheduled follow-up emails</li>
               <li>CRM status check before each send</li>
-              <li>Auto-stop on customer reply</li>
+              <li>Reply-aware follow-up handling</li>
             </ul>
           </article>
 
-          <!-- ── 04 ── -->
           <article class="service-card">
             <span class="service-card__number">04</span>
+
             <h3 class="service-card__title">Appointment Booking Automation</h3>
+
             <p class="service-card__desc">
-              Integrates with Cal.com or Calendly to handle booking confirmations,
-              reminder emails, and cancellation or rescheduling events — all
-              triggered automatically without manual input.
+              Connect Cal.com or Calendly with your lead workflow to manage booking
+              confirmations, appointment reminders, and supported cancellation or
+              rescheduling events.
             </p>
+
             <ul class="service-card__points">
               <li>Cal.com or Calendly integration</li>
-              <li>24-hour &amp; 1-hour reminder emails</li>
+              <li>Booking confirmation and reminders</li>
               <li>Cancellation &amp; rescheduling handling</li>
             </ul>
           </article>
 
-          <!-- ── 05 ── -->
           <article class="service-card">
             <span class="service-card__number">05</span>
-            <h3 class="service-card__title">Customer Reply Detection &amp; CRM Update</h3>
+
+            <h3 class="service-card__title">
+              Customer Reply Detection &amp; CRM Update
+            </h3>
+
             <p class="service-card__desc">
-              Monitors incoming Gmail replies from leads and customers. When a
-              reply is detected, the CRM record is updated and the owner receives
-              a structured notification with the next recommended action.
+              Monitor incoming customer email replies, match them to the relevant
+              lead record, update the CRM status, and notify the responsible agent
+              so the next action is visible.
             </p>
+
             <ul class="service-card__points">
               <li>Gmail reply monitoring</li>
               <li>Automatic CRM status update</li>
-              <li>Owner notification with context</li>
+              <li>Agent notification with context</li>
             </ul>
           </article>
 
-          <!-- ── 06 ── -->
           <article class="service-card">
             <span class="service-card__number">06</span>
-            <h3 class="service-card__title">Meeting Outcome &amp; Pipeline Tracking</h3>
+
+            <h3 class="service-card__title">
+              Meeting Outcome &amp; Pipeline Tracking
+            </h3>
+
             <p class="service-card__desc">
-              Records the result of each meeting across five possible outcomes
-              and updates the CRM pipeline stage accordingly — giving the team
-              a live, accurate view of where every lead stands.
+              Record what happened after an appointment and update the relevant
+              lead or pipeline status, helping the team maintain a clearer view
+              of each prospect's progress.
             </p>
+
             <ul class="service-card__points">
-              <li>5-outcome meeting tracking</li>
-              <li>Automatic CRM pipeline updates</li>
-              <li>Live deal-stage dashboard</li>
+              <li>Five-outcome meeting tracking</li>
+              <li>CRM pipeline status updates</li>
+              <li>Structured meeting notes and alerts</li>
             </ul>
           </article>
 
-        </div><!-- /services__grid -->
+        </div>
       </div>
     </section>
 
-    <!-- ═══════════════════ PROJECTS ═══════════════════ -->
+    <!-- PROJECTS -->
     <section class="projects" id="projects">
       <div class="container">
+
         <div class="section-header">
-          <h2 class="section-title">Portfolio Projects</h2>
+          <h2 class="section-title">Real Estate Automation Projects</h2>
+
           <p class="section-desc">
-            Two automation builds demonstrating lead management and appointment
-            automation for real estate businesses.
+            Two real-estate portfolio demonstrations showing different approaches
+            to lead intake, qualification, CRM management, follow-up, and appointment
+            automation. These are independently built portfolio projects, not client deployments.
           </p>
         </div>
 
         <div class="projects__grid">
 
-          <!-- Project 01 -->
-          <!-- Swap image: images/project-01.jpg -->
+          <!-- PROJECT 01 -->
           <article class="project-card">
+
             <div class="project-card__image">
-              <img src="images/project01.png" alt="Real Estate Lead Management & Appointment Automation" />
+              <img
+                src="images/project01.png"
+                alt="Real Estate Lead Management and Appointment Automation system"
+              />
             </div>
+
             <div class="project-card__body">
+
               <div class="project-card__header">
                 <span class="project-card__number">01</span>
+
                 <div class="project-card__tags">
                   <span class="tag">n8n</span>
                   <span class="tag">Lovable</span>
@@ -437,34 +1238,59 @@
                   <span class="tag">AI/LLM</span>
                 </div>
               </div>
+
               <h3 class="project-card__title">
                 Real Estate Lead Management &amp; Appointment Automation
               </h3>
+
               <p class="project-card__desc">
-                A full n8n system for US residential real estate teams. Covers
-                AI-assisted qualification, Google Sheets CRM, Gmail follow-up,
-                Cal.com booking, appointment reminders, and error notifications.
+                An integrated n8n demonstration for US residential real estate teams.
+                It connects website lead intake, AI-assisted qualification, Google
+                Sheets CRM management, Gmail follow-up and reply handling, Cal.com
+                appointment events, meeting outcome tracking, and error notifications.
               </p>
+
               <div class="project-card__links">
-                <a href="https://drive.google.com/file/d/18Bflc6r4Y4vWEDnqaIC98IYigZd0WMRs/view?usp=drive_link"
-                   class="btn btn--outline btn--sm" target="_blank" rel="noopener">Watch Demo</a>
-                <a href="https://trusty-form-retry.lovable.app/"
-                   class="btn btn--ghost btn--sm" target="_blank" rel="noopener">Lead Form</a>
-                <a href="https://github.com/omi-mojumdar/real-estate-lead-management-automation/tree/main"
-                   class="btn btn--ghost btn--sm" target="_blank" rel="noopener">GitHub</a>
+                <a
+                  href="https://drive.google.com/file/d/18Bflc6r4Y4vWEDnqaIC98IYigZd0WMRs/view?usp=drive_link"
+                  class="btn btn--outline btn--sm"
+                  target="_blank"
+                  rel="noopener"
+                >Watch Demo</a>
+
+                <a
+                  href="https://trusty-form-retry.lovable.app/"
+                  class="btn btn--ghost btn--sm"
+                  target="_blank"
+                  rel="noopener"
+                >Lead Form</a>
+
+                <a
+                  href="https://github.com/omi-mojumdar/real-estate-lead-management-automation/tree/main"
+                  class="btn btn--ghost btn--sm"
+                  target="_blank"
+                  rel="noopener"
+                >GitHub</a>
               </div>
+
             </div>
           </article>
 
-          <!-- Project 02 -->
-          <!-- Swap image: images/project-02.jpg -->
+          <!-- PROJECT 02 -->
           <article class="project-card">
+
             <div class="project-card__image">
-              <img src="images/project02.png" alt="Real Estate Lead-to-Appointment Automation" />
+              <img
+                src="images/project02.png"
+                alt="Real Estate Lead-to-Appointment Automation with Tally, Gemini and HubSpot"
+              />
             </div>
+
             <div class="project-card__body">
+
               <div class="project-card__header">
                 <span class="project-card__number">02</span>
+
                 <div class="project-card__tags">
                   <span class="tag">n8n</span>
                   <span class="tag">Tally</span>
@@ -474,43 +1300,86 @@
                   <span class="tag">Slack</span>
                 </div>
               </div>
+
               <h3 class="project-card__title">
                 Real Estate Lead-to-Appointment Automation
               </h3>
+
               <p class="project-card__desc">
-                Uses Tally for property inquiry intake, Gemini 2.5 Flash for
-                buyer/seller/renter classification, HubSpot for CRM, Gmail and
-                Slack for communications, and Calendly for appointment booking.
+                A real-estate enquiry workflow using Tally for intake, Gemini 2.5 Flash
+                for buyer/seller/renter classification, HubSpot for contact management,
+                Gmail and Slack for communications, and Calendly for appointment booking.
               </p>
+
               <div class="project-card__links">
-                <a href="https://drive.google.com/file/d/1zhtzaz27QNRyiLj3R80xjmwn63vKcMNr/view?usp=drive_link"
-                   class="btn btn--outline btn--sm" target="_blank" rel="noopener">Watch Demo</a>
-                <a href="https://github.com/omi-mojumdar/real-estate-lead-to-appointment-automation"
-                   class="btn btn--ghost btn--sm" target="_blank" rel="noopener">GitHub</a>
+                <a
+                  href="https://drive.google.com/file/d/1zhtzaz27QNRyiLj3R80xjmwn63vKcMNr/view?usp=drive_link"
+                  class="btn btn--outline btn--sm"
+                  target="_blank"
+                  rel="noopener"
+                >Watch Demo</a>
+
+                <a
+                  href="https://github.com/omi-mojumdar/real-estate-lead-to-appointment-automation"
+                  class="btn btn--ghost btn--sm"
+                  target="_blank"
+                  rel="noopener"
+                >GitHub</a>
               </div>
+
             </div>
           </article>
 
-        </div><!-- /projects__grid -->
+        </div>
+
+        <p class="table-note" style="text-align:center; margin-top:18px;">
+          Portfolio transparency: these projects use sample/test data and are not represented as live client deployments. Each client implementation requires its own discovery, configuration, acceptance testing, and approval.
+        </p>
+
       </div>
     </section>
 
-    <!-- ═══════════════════ PRICING ═══════════════════ -->
+    <!-- PRICING INTRO -->
     <section class="pricing-intro" id="packages">
-      <div class="eyebrow"><span class="eyebrow-dot"></span> Real Estate OS · Implementation Pricing</div>
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Real Estate OS · Implementation Pricing
+      </div>
+
       <h2>Simple, transparent pricing</h2>
-      <p>Fixed-scope implementation. No surprise fees. Start with the lead-management foundation and add capabilities as your operation grows.</p>
-      <p class="delivery-line"><strong>Foundation: 1 week</strong> &nbsp;·&nbsp; <strong>Real Estate OS Core: 2 weeks</strong> &nbsp;·&nbsp; Free 15-minute discovery call</p>
+
+      <p>
+        Fixed-scope implementation. No surprise fees. Start with the
+        lead-management foundation and add capabilities as your real estate operation grows.
+      </p>
+
+      <p class="delivery-line">
+        <strong>Foundation: 1 week</strong>
+        &nbsp;·&nbsp;
+        <strong>Real Estate OS Core: 2 weeks</strong>
+        &nbsp;·&nbsp;
+        Free 15-minute discovery call
+      </p>
     </section>
 
+    <!-- PRICING PACKAGES -->
     <section class="container plans" aria-label="Implementation packages">
-      <!-- Discovery -->
+
+      <!-- DISCOVERY -->
       <article class="plan">
         <div class="plan-name">Discovery</div>
         <div class="plan-price">$0</div>
         <div class="plan-period">Free · No obligation</div>
-        <p class="plan-desc">A 15-minute conversation to review your current lead process and identify the right starting point.</p>
-        <a class="plan-button" href="https://calendly.com/omimojumdar88/15min" target="_blank" rel="noopener">Book free call</a>
+
+        <p class="plan-desc">
+          A 15-minute conversation to review your current lead process
+          and identify the right starting point.
+        </p>
+
+        <a class="plan-button"
+           href="https://calendly.com/omimojumdar88/new-meeting"
+           target="_blank" rel="noopener">Book free call</a>
+
         <ul class="plan-features">
           <li><span class="tick">✓</span>15-minute discovery call</li>
           <li><span class="tick">✓</span>Initial lead process review</li>
@@ -518,13 +1387,22 @@
           <li><span class="tick">✓</span>Initial scope discussion</li>
         </ul>
       </article>
-      <!-- Foundation -->
+
+      <!-- FOUNDATION -->
       <article class="plan">
         <div class="plan-name">Foundation</div>
         <div class="plan-price">$1,200</div>
         <div class="plan-period">One-time · 1-week target delivery</div>
-        <p class="plan-desc">Capture, validate, qualify and organize new property inquiries in one selected CRM.</p>
-        <a class="plan-button" href="https://calendly.com/omimojumdar88/15min" target="_blank" rel="noopener">Get started</a>
+
+        <p class="plan-desc">
+          Capture, validate, qualify, and organize new property enquiries
+          in one selected CRM.
+        </p>
+
+        <a class="plan-button"
+           href="https://calendly.com/omimojumdar88/new-meeting"
+           target="_blank" rel="noopener">Get started</a>
+
         <ul class="plan-features">
           <li><span class="tick">✓</span>Up to 2 website forms or webhook intake sources</li>
           <li><span class="tick">✓</span>One CRM: HubSpot or Google Sheets</li>
@@ -535,14 +1413,23 @@
           <li><span class="tick">✓</span>14-day defect-fix warranty</li>
         </ul>
       </article>
-      <!-- Core (featured) -->
+
+      <!-- REAL ESTATE OS CORE -->
       <article class="plan featured">
-        <div class="plan-badge">Most popular</div>
+        <div class="plan-badge">Featured package</div>
         <div class="plan-name">Real Estate OS Core</div>
         <div class="plan-price">$3,500</div>
         <div class="plan-period">One-time · 2-week target delivery</div>
-        <p class="plan-desc">Connect lead capture, AI qualification, follow-up and appointment booking in one workflow system.</p>
-        <a class="plan-button" href="https://calendly.com/omimojumdar88/15min" target="_blank" rel="noopener">Get started</a>
+
+        <p class="plan-desc">
+          Connect lead capture, AI qualification, follow-up, and appointment
+          booking in one workflow system.
+        </p>
+
+        <a class="plan-button"
+           href="https://calendly.com/omimojumdar88/new-meeting"
+           target="_blank" rel="noopener">Get started</a>
+
         <ul class="plan-features">
           <li><span class="tick">✓</span>Everything in Foundation</li>
           <li><span class="tick">✓</span>One email follow-up sequence with up to 2 follow-up messages</li>
@@ -554,13 +1441,22 @@
           <li><span class="tick">✓</span>30-day defect-fix warranty</li>
         </ul>
       </article>
-      <!-- Full Suite -->
+
+      <!-- FULL SUITE -->
       <article class="plan">
         <div class="plan-name">Full Suite</div>
         <div class="plan-price" style="font-size:30px">Custom</div>
         <div class="plan-period">Scoped after discovery</div>
-        <p class="plan-desc">Extend Core with meeting outcomes and brokerage-level operations tailored to your team.</p>
-        <a class="plan-button" href="https://calendly.com/omimojumdar88/15min" target="_blank" rel="noopener">Contact us</a>
+
+        <p class="plan-desc">
+          Extend Core with meeting outcomes and brokerage-level operations
+          tailored to your team.
+        </p>
+
+        <a class="plan-button"
+           href="https://calendly.com/omimojumdar88/new-meeting"
+           target="_blank" rel="noopener">Contact us</a>
+
         <ul class="plan-features">
           <li><span class="tick">✓</span>Everything in Core</li>
           <li><span class="tick">✓</span>Five-outcome meeting tracking</li>
@@ -570,26 +1466,54 @@
           <li><span class="tick">✓</span>60-day defect-fix warranty</li>
         </ul>
       </article>
+
     </section>
 
-    <p class="scope-note container">Delivery targets begin after project kickoff, receipt of required account access, approval of workflow requirements and receipt of client materials. Each package includes configuration, testing, documentation and handover within its defined scope.</p>
+    <p class="scope-note container">
+      Delivery targets begin after project kickoff, receipt of required account access,
+      approval of workflow requirements, and receipt of client materials. Each package
+      includes configuration, testing, documentation, and handover within its defined scope.
+    </p>
 
+    <!-- TRUST STRIP -->
     <section class="container trust" aria-label="Service assurances">
-      <div class="trust-item"><span class="trust-dot"></span>Fixed-scope implementation</div>
-      <div class="trust-item"><span class="trust-dot"></span>Built from 2 independently tested portfolio systems</div>
-      <div class="trust-item"><span class="trust-dot"></span>Acceptance testing and handover</div>
-      <div class="trust-item"><span class="trust-dot"></span>n8n · Gemini AI · CRM · Scheduling</div>
+      <div class="trust-item">
+        <span class="trust-dot"></span>
+        Fixed-scope implementation
+      </div>
+
+      <div class="trust-item">
+        <span class="trust-dot"></span>
+        Two documented real-estate portfolio demonstrations
+      </div>
+
+      <div class="trust-item">
+        <span class="trust-dot"></span>
+        Acceptance testing and handover
+      </div>
+
+      <div class="trust-item">
+        <span class="trust-dot"></span>
+        n8n · AI · CRM · Scheduling
+      </div>
     </section>
 
-    <!-- ═══════════════════ COMPARE TABLE ═══════════════════ -->
+    <!-- COMPARE TABLE -->
     <section class="container pricing-section" id="compare">
+
       <div class="section-heading">
         <div class="section-kicker">Package details</div>
         <h2>Compare plans</h2>
-        <p>See which capabilities are included in each implementation. Each project uses one selected CRM and one selected scheduling platform.</p>
+
+        <p>
+          See which capabilities are included in each implementation.
+          Each project uses one selected CRM and one selected scheduling platform.
+        </p>
       </div>
+
       <div class="table-wrap">
         <table aria-label="Plan feature comparison">
+
           <thead>
             <tr>
               <th>Feature</th>
@@ -599,237 +1523,676 @@
               <th>Full Suite</th>
             </tr>
           </thead>
+
           <tbody>
-            <tr class="group-row"><td colspan="5">Lead capture &amp; CRM</td></tr>
-            <tr><td>Up to 2 website form / webhook intake sources</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Field validation and normalization</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Duplicate detection</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>One selected CRM: HubSpot or Google Sheets</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Gmail and Slack agent notifications</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr class="group-row"><td colspan="5">AI qualification</td></tr>
-            <tr><td>Buyer / Seller / Renter classification</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Hot / Warm / Cold scoring</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Low-confidence cases flagged for agent review</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr class="group-row"><td colspan="5">Follow-up &amp; reply handling</td></tr>
-            <tr><td>One email follow-up sequence (up to 2 follow-up messages)</td><td class="no">—</td><td class="no">—</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>CRM status check before scheduled sends</td><td class="no">—</td><td class="no">—</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Gmail reply detection and sequence suppression</td><td class="no">—</td><td class="no">—</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr class="group-row"><td colspan="5">Appointment booking</td></tr>
-            <tr><td>One scheduling integration: Cal.com or Calendly</td><td class="no">—</td><td class="no">—</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Booking confirmation email</td><td class="no">—</td><td class="no">—</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>24-hour and 1-hour email reminders</td><td class="no">—</td><td class="no">—</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Cancellation and rescheduling event handling</td><td class="no">—</td><td class="no">—</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr class="group-row"><td colspan="5">Meeting outcomes &amp; brokerage reporting</td></tr>
-            <tr><td>Five-outcome meeting tracking</td><td class="no">—</td><td class="no">—</td><td class="core-col no">—</td><td class="yes">✓</td></tr>
-            <tr><td>CRM pipeline status updates from meeting outcome</td><td class="no">—</td><td class="no">—</td><td class="core-col no">—</td><td class="yes">✓</td></tr>
-            <tr><td>Brokerage lead routing (round-robin / territory / performance)</td><td class="no">—</td><td class="no">—</td><td class="core-col no">—</td><td><span class="custom">Custom scope</span></td></tr>
-            <tr><td>Broker performance dashboard and weekly attribution reporting</td><td class="no">—</td><td class="no">—</td><td class="core-col no">—</td><td><span class="custom">Custom scope</span></td></tr>
-            <tr class="group-row"><td colspan="5">Delivery &amp; support</td></tr>
-            <tr><td>Error handler and failure alerts</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Documentation and handover</td><td class="no">—</td><td class="yes">✓</td><td class="core-col yes">✓</td><td class="yes">✓</td></tr>
-            <tr><td>Defect-fix warranty</td><td class="no">—</td><td>14 days</td><td class="core-col">30 days</td><td>60 days</td></tr>
-            <tr><td>Support channel</td><td class="no">—</td><td>Email</td><td class="core-col">Email</td><td>Priority support</td></tr>
+
+            <tr class="group-row">
+              <td colspan="5">Lead capture &amp; CRM</td>
+            </tr>
+
+            <tr>
+              <td>Up to 2 website form / webhook intake sources</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Field validation and normalization</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Duplicate detection</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>One selected CRM: HubSpot or Google Sheets</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Gmail and Slack agent notifications</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr class="group-row">
+              <td colspan="5">AI qualification</td>
+            </tr>
+
+            <tr>
+              <td>Buyer / Seller / Renter classification</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Hot / Warm / Cold scoring</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Low-confidence cases flagged for agent review</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr class="group-row">
+              <td colspan="5">Follow-up &amp; reply handling</td>
+            </tr>
+
+            <tr>
+              <td>One email follow-up sequence (up to 2 follow-up messages)</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>CRM status check before scheduled sends</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Gmail reply detection and sequence suppression</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr class="group-row">
+              <td colspan="5">Appointment booking</td>
+            </tr>
+
+            <tr>
+              <td>One scheduling integration: Cal.com or Calendly</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Booking confirmation email</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>24-hour and 1-hour email reminders</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Cancellation and rescheduling event handling</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr class="group-row">
+              <td colspan="5">Meeting outcomes &amp; brokerage reporting</td>
+            </tr>
+
+            <tr>
+              <td>Five-outcome meeting tracking</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col no">—</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>CRM pipeline status updates from meeting outcome</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col no">—</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Brokerage lead routing (round-robin / territory / performance)</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col no">—</td>
+              <td><span class="custom">Custom scope</span></td>
+            </tr>
+
+            <tr>
+              <td>Broker performance dashboard and weekly attribution reporting</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="core-col no">—</td>
+              <td><span class="custom">Custom scope</span></td>
+            </tr>
+
+            <tr class="group-row">
+              <td colspan="5">Delivery &amp; support</td>
+            </tr>
+
+            <tr>
+              <td>Error handler and failure alerts</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Documentation and handover</td>
+              <td class="no">—</td>
+              <td class="yes">✓</td>
+              <td class="core-col yes">✓</td>
+              <td class="yes">✓</td>
+            </tr>
+
+            <tr>
+              <td>Defect-fix warranty</td>
+              <td class="no">—</td>
+              <td>14 days</td>
+              <td class="core-col">30 days</td>
+              <td>60 days</td>
+            </tr>
+
+            <tr>
+              <td>Support channel</td>
+              <td class="no">—</td>
+              <td>Email</td>
+              <td class="core-col">Email</td>
+              <td>Priority support</td>
+            </tr>
+
           </tbody>
         </table>
       </div>
-      <p class="table-note">Custom-scope features are designed and quoted after discovery. SMS automation, additional CRM platforms, additional intake sources and major new workflows are separately scoped and priced.</p>
+
+      <p class="table-note">
+        Custom-scope features are designed and quoted after discovery.
+        SMS automation, additional CRM platforms, additional intake sources,
+        and major new workflows are separately scoped and priced.
+      </p>
+
     </section>
 
-    <!-- ═══════════════════ MAINTENANCE ═══════════════════ -->
+    <!-- MAINTENANCE -->
     <section class="maintenance-section" id="maintenance">
       <div class="container">
+
         <div class="section-heading">
           <div class="section-kicker">After launch</div>
           <h2>Ongoing maintenance</h2>
-          <p>Monitoring and support are separate from the one-time implementation fee. Choose the level of ongoing assistance your system needs.</p>
+          <p>
+            Monitoring and support are separate from the one-time implementation fee.
+            Choose the level of ongoing assistance your system needs.
+          </p>
         </div>
+
         <div class="maint-grid">
+
           <article class="maint-card">
             <div class="maint-name">Monitor</div>
             <div class="maint-price">$150 <span>/ month</span></div>
-            <p class="maint-desc">For a stable system that needs routine health checks and failure visibility.</p>
+
+            <p class="maint-desc">
+              For a stable system that needs routine health checks and failure visibility.
+            </p>
+
             <ul class="maint-list">
               <li><span class="tick">✓</span>Weekly workflow health review</li>
               <li><span class="tick">✓</span>Failure alert review</li>
               <li><span class="tick">✓</span>Up to 1 hour of troubleshooting monthly</li>
             </ul>
           </article>
+
           <article class="maint-card recommended">
             <div class="maint-name">Care · Recommended</div>
             <div class="maint-price">$350 <span>/ month</span></div>
-            <p class="maint-desc">For active systems that need monitoring, issue diagnosis and small adjustments.</p>
+
+            <p class="maint-desc">
+              For active systems that need monitoring, issue diagnosis, and small adjustments.
+            </p>
+
             <ul class="maint-list">
               <li><span class="tick">✓</span>Everything in Monitor</li>
               <li><span class="tick">✓</span>Up to 3 hours of minor changes monthly</li>
               <li><span class="tick">✓</span>Monthly system status summary</li>
             </ul>
           </article>
+
           <article class="maint-card">
             <div class="maint-name">Managed</div>
             <div class="maint-price">$800 <span>/ month</span></div>
-            <p class="maint-desc">For teams that want proactive monitoring and a defined allocation for ongoing improvements.</p>
+
+            <p class="maint-desc">
+              For teams that want proactive monitoring and a defined allocation for ongoing improvements.
+            </p>
+
             <ul class="maint-list">
               <li><span class="tick">✓</span>Everything in Care</li>
               <li><span class="tick">✓</span>Up to 8 hours of changes monthly</li>
               <li><span class="tick">✓</span>Monthly performance review</li>
             </ul>
           </article>
+
         </div>
-        <p class="table-note">Maintenance hours cover support for the delivered workflows. Unused hours do not roll over. New modules, major integrations and scope expansions are quoted separately.</p>
+
+        <p class="table-note">
+          Maintenance hours cover support for the delivered workflows.
+          Unused hours do not roll over. New modules, major integrations,
+          and scope expansions are quoted separately.
+        </p>
+
       </div>
     </section>
 
-    <!-- ═══════════════════ HOW IT WORKS ═══════════════════ -->
+    <!-- HOW IT WORKS -->
     <section class="process" id="how-it-works">
       <div class="container">
+
         <div class="section-header">
-          <h2 class="section-title">How a Project Works</h2>
-          <p class="section-desc">Three straightforward steps from first conversation to a live workflow.</p>
+          <h2 class="section-title">How a Real Estate Automation Project Works</h2>
+          <p class="section-desc">
+            Three straightforward steps from first conversation to a tested workflow.
+          </p>
         </div>
+
         <ol class="process__steps">
+
           <li class="process__step">
             <div class="process__step-num">1</div>
+
             <div class="process__step-content">
-              <h3>Discover your process</h3>
-              <p>We discuss how enquiries arrive, what qualification or eligibility checks apply, how estimates are prepared, what follow-ups you send, and which tools your team already uses. We identify the most useful workflow to improve first.</p>
+              <h3>Understand your lead process</h3>
+              <p>
+                We discuss where buyer, seller, and renter enquiries arrive,
+                how your team qualifies them, which CRM you use, how follow-ups
+                work, and how appointments are managed. We identify the most
+                useful process to improve first.
+              </p>
             </div>
           </li>
+
           <li class="process__step">
             <div class="process__step-num">2</div>
+
             <div class="process__step-content">
               <h3>Design and build the automation</h3>
-              <p>I map the agreed process, build the workflows, and connect the required forms, spreadsheets, email services, APIs, and AI components. Your business rules — eligibility criteria, estimate logic, follow-up limits — are confirmed with you before development.</p>
+              <p>
+                I map the agreed process, build the workflows, and connect the
+                required forms, CRM, email services, scheduling tools, APIs, and
+                AI components. Your qualification rules, follow-up limits, and
+                routing requirements are confirmed before development.
+              </p>
             </div>
           </li>
+
           <li class="process__step">
             <div class="process__step-num">3</div>
+
             <div class="process__step-content">
               <h3>Test, hand over, and improve</h3>
-              <p>We test normal and edge cases, review notifications and error handling, and confirm the workflow behaves as agreed. I provide a clear handover explaining how it works, what your team needs to do, and how to request support.</p>
+              <p>
+                We test normal and edge cases, review CRM updates, notifications,
+                appointment events, and error handling, then confirm that the
+                workflow behaves as agreed. I provide documentation and a
+                handover for your team.
+              </p>
             </div>
           </li>
+
         </ol>
       </div>
     </section>
 
-    <!-- ═══════════════════ FAQ ═══════════════════ -->
+    <!-- FAQ -->
     <section class="container pricing-section" id="faq">
+
       <div class="section-heading" style="text-align:left; margin-bottom:25px">
         <div class="section-kicker">Getting started</div>
         <h2>Frequently asked questions</h2>
-        <p>Clear answers about package scope, integrations, payment and ongoing support.</p>
+        <p>
+          Clear answers about package scope, integrations, payment, and ongoing support.
+        </p>
       </div>
+
       <div class="faq-layout">
+
         <div class="faq-tabs" role="tablist" aria-label="FAQ categories">
-          <button class="faq-tab active" type="button" role="tab" aria-selected="true" data-panel="faq-packages" onclick="showFaqPanel(this)">
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5.5 10 2l7 3.5v9L10 18l-7-3.5v-9Z"/><path d="m3 5.5 7 3.7 7-3.7M10 9.2V18"/></svg> Packages
+
+          <button
+            class="faq-tab active"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-panel="faq-packages"
+            onclick="showFaqPanel(this)"
+          >
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 5.5 10 2l7 3.5v9L10 18l-7-3.5v-9Z"/>
+              <path d="m3 5.5 7 3.7 7-3.7M10 9.2V18"/>
+            </svg>
+            Packages
           </button>
-          <button class="faq-tab" type="button" role="tab" aria-selected="false" data-panel="faq-payment" onclick="showFaqPanel(this)">
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="4" width="15" height="12" rx="2"/><path d="M2.5 8h15M6 12h3"/></svg> Payments &amp; costs
+
+          <button
+            class="faq-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-panel="faq-payment"
+            onclick="showFaqPanel(this)"
+          >
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2.5" y="4" width="15" height="12" rx="2"/>
+              <path d="M2.5 8h15M6 12h3"/>
+            </svg>
+            Payments &amp; costs
           </button>
-          <button class="faq-tab" type="button" role="tab" aria-selected="false" data-panel="faq-support" onclick="showFaqPanel(this)">
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 10a7 7 0 0 1 14 0v4a2 2 0 0 1-2 2h-1v-5h3M3 11h3v5H5a2 2 0 0 1-2-2v-3Z"/></svg> Support
+
+          <button
+            class="faq-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-panel="faq-support"
+            onclick="showFaqPanel(this)"
+          >
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 10a7 7 0 0 1 14 0v4a2 2 0 0 1-2 2h-1v-5h3M3 11h3v5H5a2 2 0 0 1-2-2v-3Z"/>
+            </svg>
+            Support
           </button>
+
         </div>
+
         <div class="faq-content">
+
+          <!-- PACKAGES -->
           <div class="faq-panel active" id="faq-packages" role="tabpanel">
             <div class="faq-list">
+
               <div class="faq-item open">
-                <button class="faq-question" type="button" aria-expanded="true" onclick="toggleFaq(this)">Which CRM and scheduling platforms do you integrate with?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">Standard CRM options are HubSpot or Google Sheets, and standard scheduling options are Cal.com or Calendly. Each implementation includes one selected CRM and, when booking is included, one selected scheduling platform. Additional platforms are scoped and quoted separately.</div>
+                <button class="faq-question" type="button" aria-expanded="true" onclick="toggleFaq(this)">
+                  Which CRM and scheduling platforms do you integrate with?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Standard CRM options are HubSpot or Google Sheets, and standard
+                  scheduling options are Cal.com or Calendly. Each implementation
+                  includes one selected CRM and, when booking is included, one
+                  selected scheduling platform. Additional platforms are scoped
+                  and quoted separately.
+                </div>
               </div>
+
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">What is included in Foundation?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">Foundation includes up to two website form or webhook intake sources, one CRM, field validation, duplicate detection, Buyer/Seller/Renter classification, Hot/Warm/Cold scoring, low-confidence review routing, Gmail and Slack notifications, error alerts, testing and handover.</div>
+                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+                  What is included in Foundation?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Foundation includes up to two website form or webhook intake
+                  sources, one CRM, field validation, duplicate detection,
+                  Buyer/Seller/Renter classification, Hot/Warm/Cold scoring,
+                  low-confidence review routing, Gmail and Slack notifications,
+                  error alerts, testing, and handover.
+                </div>
               </div>
+
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">What does Real Estate OS Core add?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">Core adds one email follow-up sequence with up to two follow-up messages, CRM-status checks, Gmail reply detection and follow-up suppression, one scheduling integration, booking confirmation emails, 24-hour and 1-hour email reminders, and configured cancellation and rescheduling event handling.</div>
+                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+                  What does Real Estate OS Core add?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Core adds one email follow-up sequence with up to two follow-up
+                  messages, CRM-status checks, Gmail reply detection and follow-up
+                  suppression, one scheduling integration, booking confirmation
+                  emails, 24-hour and 1-hour email reminders, and configured
+                  cancellation and rescheduling event handling.
+                </div>
               </div>
+
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">Can I start with Foundation and upgrade later?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">Yes. Foundation is designed as the starting layer. Follow-up, reply handling, appointment booking and meeting outcome modules can be added later using the existing CRM structure, subject to a review of the original implementation.</div>
+                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+                  Can I start with Foundation and upgrade later?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Yes. Foundation is designed as the starting layer. Follow-up,
+                  reply handling, appointment booking, and meeting outcome
+                  modules can be added later using the existing CRM structure,
+                  subject to a review of the original implementation.
+                </div>
               </div>
+
             </div>
           </div>
+
+          <!-- PAYMENTS -->
           <div class="faq-panel" id="faq-payment" role="tabpanel">
             <div class="faq-list">
+
               <div class="faq-item open">
-                <button class="faq-question" type="button" aria-expanded="true" onclick="toggleFaq(this)">Are third-party software and usage costs included?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">No. The implementation fee covers the configured automation scope, testing, documentation and handover. The client pays providers directly for required subscriptions and usage, including n8n hosting, CRM plans, AI model usage, scheduling upgrades, and domains.</div>
+                <button class="faq-question" type="button" aria-expanded="true" onclick="toggleFaq(this)">
+                  Are third-party software and usage costs included?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  No. The implementation fee covers the configured automation
+                  scope, testing, documentation, and handover. The client pays
+                  providers directly for required subscriptions and usage,
+                  including n8n hosting, CRM plans, AI model usage, scheduling
+                  upgrades, and domains.
+                </div>
               </div>
+
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">How does payment work?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">For Foundation and Core, payment is 50% upfront and 50% after the agreed acceptance tests pass and the system is handed over. Full Suite projects use milestone payments defined in the proposal.</div>
+                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+                  How does payment work?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  For Foundation and Core, payment is 50% upfront and 50% after
+                  the agreed acceptance tests pass and the system is handed over.
+                  Full Suite projects use milestone payments defined in the proposal.
+                </div>
               </div>
+
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">When do delivery timelines begin?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">The 1-week Foundation and 2-week Core target timelines begin after project kickoff, receipt of required account access and client materials, and approval of the workflow requirements. Delays in access or approvals can change the delivery schedule.</div>
+                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+                  When do delivery timelines begin?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  The 1-week Foundation and 2-week Core target timelines begin
+                  after project kickoff, receipt of required account access and
+                  client materials, and approval of the workflow requirements.
+                  Delays in access or approvals can change the delivery schedule.
+                </div>
               </div>
+
             </div>
           </div>
+
+          <!-- SUPPORT -->
           <div class="faq-panel" id="faq-support" role="tabpanel">
             <div class="faq-list">
+
               <div class="faq-item open">
-                <button class="faq-question" type="button" aria-expanded="true" onclick="toggleFaq(this)">What does the defect-fix warranty cover?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">The warranty covers defects that prevent the delivered workflows from meeting the documented acceptance criteria: 14 days for Foundation, 30 days for Core and 60 days for Full Suite. It does not cover new features, third-party outages, or provider policy changes.</div>
+                <button class="faq-question" type="button" aria-expanded="true" onclick="toggleFaq(this)">
+                  What does the defect-fix warranty cover?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  The warranty covers defects that prevent the delivered workflows
+                  from meeting the documented acceptance criteria: 14 days for
+                  Foundation, 30 days for Core, and 60 days for Full Suite.
+                  It does not cover new features, third-party outages, or provider
+                  policy changes.
+                </div>
               </div>
+
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">What is included in monthly maintenance?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">Maintenance includes the monitoring, troubleshooting and change allowance listed in the selected plan. New modules, major integrations and scope expansions are quoted separately. Unused monthly hours do not roll over.</div>
+                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+                  What is included in monthly maintenance?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Maintenance includes the monitoring, troubleshooting, and
+                  change allowance listed in the selected plan. New modules,
+                  major integrations, and scope expansions are quoted separately.
+                  Unused monthly hours do not roll over.
+                </div>
               </div>
+
               <div class="faq-item">
-                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">Do you work with businesses outside real estate?<span class="faq-chevron">⌄</span></button>
-                <div class="faq-answer">Real Estate OS is focused on U.S. residential real estate teams and brokerages. The underlying lead capture, qualification, follow-up and booking patterns can be adapted for other service businesses through a separate discovery and scope process.</div>
+                <button class="faq-question" type="button" aria-expanded="false" onclick="toggleFaq(this)">
+                  Do you work with businesses outside real estate?
+                  <span class="faq-chevron">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  My primary focus is US residential real estate teams and
+                  brokerages. The underlying lead capture, qualification,
+                  follow-up, and booking patterns can be adapted for other
+                  service businesses through a separate discovery and scope process.
+                </div>
               </div>
+
             </div>
           </div>
+
         </div>
       </div>
 
+      <!-- FINAL CTA -->
       <div class="pricing-cta">
-        <h2>Ready to improve your lead operations?</h2>
-        <p>Book a free 15-minute discovery call. Review your current process and identify the right starting package.</p>
-        <a class="pricing-cta-btn" href="https://calendly.com/omimojumdar88/15min" target="_blank" rel="noopener">Book a free discovery call</a>
+        <h2>Ready to improve your real estate lead operations?</h2>
+
+        <p>
+          Book a free 15-minute discovery call. Review your current lead
+          process and identify a practical starting point.
+        </p>
+
+        <a
+          class="pricing-cta-btn"
+          href="https://calendly.com/omimojumdar88/new-meeting"
+          target="_blank"
+          rel="noopener"
+        >
+          Book a free discovery call
+        </a>
       </div>
+
     </section>
 
   </main>
 
-  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
+
       <div class="footer-grid">
+
         <div class="footer-brand">
-          <a class="nav__logo" href="#">Omi Mojumdar</a>
-          <p>AI Automation &amp; Agent Developer based in Bangladesh. Building practical lead management, follow-up, and customer support automation for businesses.</p>
-          <a class="footer-contact-btn" href="https://calendly.com/omimojumdar88/15min" target="_blank" rel="noopener">Contact / Book a call</a>
+          <a class="nav__logo" href="#hero">
+            Real Estate · Omi Mojumdar
+          </a>
+
+          <p>
+            Real Estate AI Automation Specialist based in Bangladesh.
+            Building practical lead capture, qualification, CRM, follow-up,
+            and appointment workflows for US residential real estate teams.
+          </p>
+
+          <a
+            class="footer-contact-btn"
+            href="https://calendly.com/omimojumdar88/new-meeting"
+            target="_blank"
+            rel="noopener"
+          >
+            Contact / Book a call
+          </a>
         </div>
+
         <div class="footer-col">
           <h3>Services</h3>
-          <a href="#services">Lead Capture &amp; Qualification</a>
-          <a href="#services">Estimate Follow-Up</a>
+          <a href="#services">Lead Capture &amp; CRM</a>
+          <a href="#services">AI Lead Qualification</a>
+          <a href="#services">Follow-Up &amp; Booking</a>
           <a href="#packages">Pricing</a>
         </div>
+
         <div class="footer-col">
           <h3>Portfolio</h3>
-          <a href="#projects">Project 01 — Real Estate OS</a>
+          <a href="#projects">Project 01 — Real Estate Lead Management</a>
           <a href="#projects">Project 02 — Lead-to-Appointment</a>
           <a href="#compare">Compare packages</a>
         </div>
+
         <div class="footer-col">
           <h3>Resources</h3>
           <a href="#faq">Frequently asked questions</a>
           <a href="#maintenance">Ongoing maintenance</a>
-          <a href="mailto:omimojumdar88@gmail.com">Email support</a>
+          <a href="mailto:omimojumdar88@gmail.com">Email</a>
         </div>
+
       </div>
+
       <div class="footer-bottom">
-        <span>© <span id="year"></span> Omi Mojumdar. All rights reserved. Projects are portfolio demonstrations and are not represented as client deployments.</span>
+
+        <span>
+          © <span id="year"></span> Omi Mojumdar. All rights reserved.
+          Portfolio projects use sample/test data and are not represented
+          as client deployments.
+        </span>
+
         <div class="socials">
-          <a href="https://www.linkedin.com/in/omi-mojumdar-900923388/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-          <a href="mailto:omimojumdar88@gmail.com" aria-label="Email">@</a>
+          <a
+            href="https://www.linkedin.com/in/omi-mojumdar-900923388/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+          >in</a>
+
+          <a
+            href="mailto:omimojumdar88@gmail.com"
+            aria-label="Email"
+          >@</a>
         </div>
+
       </div>
     </div>
   </footer>
@@ -838,26 +2201,38 @@
     function toggleFaq(button) {
       const item = button.closest('.faq-item');
       const wasOpen = item.classList.contains('open');
+
       item.classList.toggle('open', !wasOpen);
       button.setAttribute('aria-expanded', String(!wasOpen));
     }
+
     function showFaqPanel(button) {
       document.querySelectorAll('.faq-tab').forEach(tab => {
         const selected = tab === button;
+
         tab.classList.toggle('active', selected);
         tab.setAttribute('aria-selected', String(selected));
       });
+
       document.querySelectorAll('.faq-panel').forEach(panel => {
         panel.classList.toggle('active', panel.id === button.dataset.panel);
       });
     }
+
     function toggleMenu() {
       const nav = document.getElementById('topNav');
       const button = nav.querySelector('.menu-toggle');
+
       nav.classList.toggle('mobile-open');
-      button.setAttribute('aria-expanded', String(nav.classList.contains('mobile-open')));
+
+      button.setAttribute(
+        'aria-expanded',
+        String(nav.classList.contains('mobile-open'))
+      );
     }
+
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+
 </body>
 </html>
