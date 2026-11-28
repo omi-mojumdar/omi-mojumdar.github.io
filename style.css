@@ -1,0 +1,695 @@
+/* ═══════════════════════════════════════════════════════════
+   STYLE.CSS — Omi Mojumdar · AI Automation Portfolio
+   Design: INBIO-inspired · Brand color: Blue
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── 1. CSS Variables ─────────────────────────────────────── */
+:root {
+  /* Brand */
+  --blue:        #2563EB;
+  --blue-dark:   #1D4ED8;
+  --blue-light:  #EFF6FF;
+  --blue-mid:    #DBEAFE;
+  --blue-glow:   rgba(37, 99, 235, 0.18);
+
+  /* Override inline pricing purple → blue */
+  --purple:      #2563EB;
+  --purple-dark: #1D4ED8;
+  --purple-soft: #EFF6FF;
+  --green:       #16A34A;
+  --green-soft:  #DCFCE7;
+
+  /* Text */
+  --ink:         #0F172A;
+  --ink-mid:     #1E293B;
+  --muted:       #64748B;
+  --muted-light: #94A3B8;
+
+  /* Surfaces */
+  --white:       #FFFFFF;
+  --bg-soft:     #F1F5F9;   /* light gray — hero, alternating sections */
+  --bg-gray:     #F8FAFC;
+  --border:      #E2E8F0;
+
+  /* Shadows */
+  --shadow-sm:   0 1px 4px rgba(15, 23, 42, .06);
+  --shadow-md:   0 4px 20px rgba(15, 23, 42, .08);
+  --shadow-blue: 0 8px 28px rgba(37, 99, 235, .18);
+
+  /* Radii */
+  --radius:    12px;
+  --radius-sm:  8px;
+  --radius-xs:  6px;
+}
+
+/* ── 2. Reset & Base ──────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+img { max-width: 100%; display: block; }
+ul, ol { list-style: none; }
+a { text-decoration: none; color: inherit; }
+
+/* ── 3. Container ─────────────────────────────────────────── */
+.container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* ══════════════════════════════════════════════════════════
+   BUTTONS
+══════════════════════════════════════════════════════════ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: all .22s ease;
+  cursor: pointer;
+  border: none;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.btn--primary {
+  background: var(--blue);
+  color: var(--white);
+  box-shadow: 0 4px 16px var(--blue-glow);
+}
+.btn--primary:hover {
+  background: var(--blue-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px var(--blue-glow);
+}
+
+.btn--secondary {
+  background: transparent;
+  color: var(--ink);
+  border: 1.5px solid var(--border);
+}
+.btn--secondary:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: var(--blue-light);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--blue);
+  border: 1.5px solid var(--blue);
+  padding: 10px 20px;
+  font-size: 12.5px;
+}
+.btn--outline:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.btn--ghost {
+  background: var(--bg-soft);
+  color: var(--ink-mid);
+  padding: 10px 20px;
+  font-size: 12.5px;
+}
+.btn--ghost:hover {
+  background: var(--blue-mid);
+  color: var(--blue);
+}
+
+.btn--sm  { padding: 8px 16px; font-size: 12px; }
+.btn--large { padding: 15px 34px; font-size: 15px; }
+
+/* ══════════════════════════════════════════════════════════
+   NAVIGATION
+══════════════════════════════════════════════════════════ */
+.site-header {
+  height: 68px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, .97);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav__logo {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.05em;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color .2s;
+  flex-shrink: 0;
+}
+.nav__logo:hover { color: var(--blue); }
+
+/* ══════════════════════════════════════════════════════════
+   SHARED SECTION HELPERS
+══════════════════════════════════════════════════════════ */
+.section-header {
+  margin-bottom: 52px;
+}
+
+/* Small uppercase "FEATURES"-style label */
+.section-header::before {
+  content: attr(data-label);
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: -.04em;
+  color: var(--ink);
+  line-height: 1.12;
+  margin-bottom: 14px;
+}
+
+.section-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.75;
+  max-width: 560px;
+}
+
+/* ══════════════════════════════════════════════════════════
+   HERO  —  Light gray split layout (INBIO style)
+══════════════════════════════════════════════════════════ */
+.hero {
+  background: var(--bg-soft);
+  padding: 90px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Soft blue radial glow top-right, like design's subtle bg depth */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: -80px; right: -80px;
+  width: 420px; height: 420px;
+  background: radial-gradient(circle, rgba(37, 99, 235, .07) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.hero__inner {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* Small "WELCOME TO MY WORLD"-style label */
+.hero__eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.hero__headline {
+  font-size: clamp(38px, 5.5vw, 64px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -.04em;
+  color: var(--ink);
+  margin-bottom: 22px;
+}
+
+/* Blue name highlight — matches "Jone Lee" in pink in the template */
+.hero__headline strong,
+.hero__headline span { color: var(--blue); }
+
+.hero__sub {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 540px;
+  margin-bottom: 40px;
+}
+
+.hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ══════════════════════════════════════════════════════════
+   ABOUT  —  White background
+══════════════════════════════════════════════════════════ */
+.about {
+  background: var(--white);
+  padding: 88px 0;
+}
+
+.about__layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 72px;
+  align-items: center;
+}
+
+/* Left column wraps text + tool tags */
+.about__content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.about__text .section-title { margin-bottom: 20px; }
+
+.about__text p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.85;
+  margin-bottom: 16px;
+  max-width: 540px;
+}
+.about__text p:last-child { margin-bottom: 0; }
+
+.about__stack {
+  padding: 28px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* Right column: profile photo */
+.about__image {
+  position: relative;
+}
+
+/* Decorative blue offset frame behind photo */
+.about__image::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  right: -18px;
+  bottom: -18px;
+  background: var(--blue-mid);
+  border-radius: var(--radius);
+  z-index: 0;
+}
+
+.about__photo {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  display: block;
+}
+
+.about__stack-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 18px;
+}
+
+/* Tags */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  background: var(--blue-light);
+  color: var(--blue);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid var(--blue-mid);
+  transition: background .2s, color .2s;
+  cursor: default;
+}
+.tag:hover {
+  background: var(--blue);
+  color: var(--white);
+  border-color: var(--blue);
+}
+
+/* ══════════════════════════════════════════════════════════
+   SERVICES  —  White, like "What I Do" section in design
+══════════════════════════════════════════════════════════ */
+.services {
+  background: var(--white);
+  padding: 88px 0;
+  border-top: 1px solid var(--border);
+}
+
+.services .section-header { max-width: 560px; }
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* ── Service card — compact 2×3 grid (INBIO-style) ── */
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: box-shadow .25s, transform .25s, border-color .25s;
+}
+.service-card:hover {
+  box-shadow: var(--shadow-blue);
+  transform: translateY(-5px);
+  border-color: var(--blue-mid);
+}
+
+/* Number badge — plays the role of the icon in INBIO */
+.service-card__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background: var(--blue-light);
+  color: var(--blue);
+  border: 1.5px solid var(--blue-mid);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 800;
+  flex-shrink: 0;
+  transition: background .2s, color .2s;
+}
+.service-card:hover .service-card__number {
+  background: var(--blue);
+  color: var(--white);
+  border-color: var(--blue);
+}
+
+.service-card__title {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -.03em;
+  color: var(--ink);
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Short 2-sentence description */
+.service-card__desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.75;
+  margin: 0;
+  flex: 1;
+}
+
+/* 3 mini bullet points */
+.service-card__points {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 0;
+  display: grid;
+  gap: 8px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+.service-card__points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 12.5px;
+  color: var(--ink-mid);
+  line-height: 1.5;
+}
+.service-card__points li::before {
+  content: '';
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+  margin-top: 5px;
+}
+
+/* ══════════════════════════════════════════════════════════
+   PROJECTS  —  Light gray, like "My Portfolio" in design
+══════════════════════════════════════════════════════════ */
+.projects {
+  background: var(--bg-soft);
+  padding: 88px 0;
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.project-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: box-shadow .25s, transform .25s, border-color .25s;
+}
+.project-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+  border-color: var(--blue-mid);
+}
+
+/* Thumbnail image — swap src with real screenshot later */
+.project-card__image {
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  background: var(--bg-soft);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+.project-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform .4s ease;
+}
+.project-card:hover .project-card__image img {
+  transform: scale(1.04);
+}
+
+/* Placeholder style when image hasn't loaded */
+.project-card__image img[src="images/project-01.jpg"],
+.project-card__image img[src="images/project-02.jpg"] {
+  background: var(--bg-soft);
+}
+
+/* Inner body — the content below the image */
+.project-card__body {
+  padding: 26px 28px 28px;
+}
+
+.project-card__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.project-card__number {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: var(--white);
+  border-radius: var(--radius-xs);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.project-card__tags .tag {
+  font-size: 10.5px;
+  padding: 4px 10px;
+}
+
+.project-card__title {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -.03em;
+  color: var(--ink);
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.project-card__desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 22px;
+}
+
+.project-card__links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ══════════════════════════════════════════════════════════
+   HOW IT WORKS  —  White, 3-step horizontal process
+══════════════════════════════════════════════════════════ */
+.process {
+  background: var(--white);
+  padding: 88px 0;
+  border-top: 1px solid var(--border);
+}
+
+.process .section-header { max-width: 560px; }
+
+.process__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  counter-reset: steps;
+  position: relative;
+}
+
+/* Connecting line between steps */
+.process__steps::before {
+  content: '';
+  position: absolute;
+  top: 23px;
+  left: calc(16.66% + 24px);
+  right: calc(16.66% + 24px);
+  height: 1px;
+  background: var(--blue-mid);
+  z-index: 0;
+}
+
+.process__step {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0 32px 0 0;
+  position: relative;
+  z-index: 1;
+}
+.process__step:last-child { padding-right: 0; }
+
+.process__step-num {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--blue);
+  color: var(--white);
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: 800;
+  flex-shrink: 0;
+  box-shadow: 0 4px 16px var(--blue-glow);
+}
+
+.process__step-content h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 10px;
+  letter-spacing: -.025em;
+  line-height: 1.3;
+}
+.process__step-content p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .about__layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .about__image::before { display: none; }
+  .about__photo { height: 340px; }
+  .process__steps {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .process__steps::before { display: none; }
+  .process__step { padding: 0; }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 64px 0 56px; }
+  .hero__headline { font-size: clamp(30px, 7.5vw, 46px); }
+  .about,
+  .services,
+  .projects,
+  .process { padding: 64px 0; }
+  .services__grid { grid-template-columns: 1fr; }
+  .projects__grid { grid-template-columns: 1fr; }
+  .service-card { padding: 24px 22px; }
+  .project-card__body { padding: 20px 22px 24px; }
+  .project-card__image { height: 180px; }
+  .section-header { margin-bottom: 36px; }
+}
+
+@media (max-width: 480px) {
+  .hero__actions { flex-direction: column; align-items: flex-start; }
+  .hero__actions .btn { width: 100%; justify-content: center; }
+  .project-card__links { flex-direction: column; }
+  .project-card__links .btn { width: 100%; justify-content: center; }
+  .about__photo { height: 280px; }
+}
